@@ -1,0 +1,6 @@
+[suricata]
+enabled = true
+filter = suricata
+logpath = /var/log/suricata/fast.log
+maxretry = 3
+bantime = 3600
